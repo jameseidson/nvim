@@ -8,3 +8,17 @@ vim.opt.scrolloff = 1024
 vim.opt.sidescrolloff = 0
 vim.opt.swapfile = false
 vim.opt.shell = "/bin/fish"
+
+-- vim.g.clipboard = {
+--   name = "OSC 52",
+--   copy = {
+--     ["+"] = require("vim.ui.clipboard.osc52").copy("+"),
+--     ["*"] = require("vim.ui.clipboard.osc52").copy("*"),
+--   },
+--   paste = {
+--     ["+"] = function() end,
+--     ["*"] = function() end,
+--   },
+-- }
+
+vim.opt.clipboard = "unnamedplus"
