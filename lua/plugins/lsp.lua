@@ -6,7 +6,6 @@ return {
       clangd = {
         filetypes = { "c", "cpp", "objc", "objcpp", "cuda" },
       },
-      jdtls = {},
       rust_analyzer = {
         initialization_options = {
           cargo = {
