@@ -3,7 +3,7 @@ return {
   opts = {
     defaults = {
       mappings = {
-        i = { ["<c-t>"] = require("telescope.actions").select_tab },
+        i = { ["<c-t>"] = "select_tab" },
       },
     },
   },
